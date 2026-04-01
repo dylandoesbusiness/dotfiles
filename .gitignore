@@ -1,0 +1,11 @@
+# Sensitive files
+*.pem
+*.key
+*secret*
+*credentials*
+.env
+
+# Cache
+__pycache__/
+*.pyc
+.cache/
